@@ -1,5 +1,9 @@
 ### Custom step names and descriptions
 
+<img width="683" alt="image" src="https://github.com/user-attachments/assets/450f4982-3a88-4412-a171-ba2e7f8dace8" />
+
+
+
 #### 1. In your Form define method:
 
 ```ruby
@@ -17,6 +21,10 @@ Key corresponds to step name you have provided in `steps %w[...]`
 #### 2. Modify _wizard.html.erb to display needed custom fields:
 
 ```erb
+<styles>
+  // your custom styles here
+</styles>
+
 <div class="schoolgirl-uniform-step-wizard vertical-wizard">
   <% form.steps.each_with_index do |step, index| %>
     <% step_config = form.steps_details[step.to_sym] %>
@@ -27,6 +35,7 @@ Key corresponds to step name you have provided in `steps %w[...]`
       <div class="milestone-content">
         <span class="milestone-title"><%= title %></span>
         <% if description.present? %>
+          <br>
           <span class="milestone-description"><%= description %></span>
         <% end %>
       </div>
