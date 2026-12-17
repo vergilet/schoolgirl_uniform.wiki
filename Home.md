@@ -1,4 +1,4 @@
-Welcome to the schoolgirl_uniform wiki! These pages describe **3.1**. Start with the [README](https://github.com/vergilet/schoolgirl_uniform#readme) for installation, storage, translations and upgrading.
+Welcome to the schoolgirl_uniform wiki! These pages describe **3.2**. Start with the [README](https://github.com/vergilet/schoolgirl_uniform#readme) for installation, storage, translations and upgrading.
 
 1. [Decorate steps](1.-Decorate-steps): step titles and descriptions, and translating them
 2. [Customize the wizard](2.-Customize-Wizard): your own step indicator and styles
